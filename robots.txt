@@ -1,0 +1,8 @@
+# robots.txt — ASCEND
+# TODO: actualizar o domínio abaixo assim que o site estiver publicado
+# (URL do GitHub Pages, ex: https://teu-username.github.io/ascend/ ou domínio próprio)
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.ascendbrand.ao/sitemap.xml
